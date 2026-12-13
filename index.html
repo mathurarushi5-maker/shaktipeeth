@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shaktipeeth — E-Library of Indian Scriptures</title>
+  <meta name="description" content="A digital library to preserve, organise and present the ancient scriptures of India." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Mukta:wght@400;500;600&family=Tiro+Devanagari+Sanskrit:ital@0;1&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap" rel="stylesheet" />
+  <script>try{var t=localStorage.getItem("sp:theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"sandhya":"prabhat");document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2c-3.6 4.8-4.4 8-2.2 10.6 1.2 1.4 3.2 1.4 4.4 0C20.4 10 19.6 6.8 16 2Z' fill='%23ff9f1c'/><path d='M1.6 17.8C7 16.6 25 16.6 30.4 17.8 28.6 24.8 22.8 28.6 16 28.6S3.4 24.8 1.6 17.8Z' fill='%23a3172f'/><path d='M5 18.8C10 20 22 20 27 18.8' fill='none' stroke='%23f4d29c' stroke-width='1.2' stroke-linecap='round'/></svg>" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#/" class="brand" aria-label="Shaktipeeth home">
+      <span class="brand-mark">ॐ</span>
+      <span class="brand-text">
+        <span class="brand-name">Shaktipeeth</span>
+        <span class="brand-sub">शक्तिपीठ · E-Library</span>
+      </span>
+    </a>
+    <div class="toggles">
+      <button class="icon-btn" id="soundToggle" type="button" aria-pressed="false" aria-label="Temple bell sounds" title="Temple bell sounds">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5v1.6M7 16.5V11a5 5 0 0 1 10 0v5.5l1.6 2H5.4Z"/><path d="M10.2 20.6a2 2 0 0 0 3.6 0"/><path class="bell-on-wave" d="M19.6 8.2a8 8 0 0 1 1 3.3M4.4 8.2a8 8 0 0 0-1 3.3"/><path class="bell-off" d="M4 4l16 16"/></svg>
+      </button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch between Prabhat (light) and Sandhya (dark)" title="Prabhat / Sandhya">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      </button>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/library" data-nav="library">Library</a>
+      <a href="#/search" data-nav="search">Search</a>
+      <a href="#/contribute" data-nav="contribute">Contribute</a>
+      <a href="#/review" data-nav="review">Expert Panel</a>
+      <a href="#/about" data-nav="about">About</a>
+    </nav>
+    <div class="toran" aria-hidden="true"><div class="toran-string"></div><div class="toran-leaves"></div></div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="warli" aria-hidden="true"></div>
+    <div class="footer-inner">
+      <div>
+        <div class="brand-name">Shaktipeeth</div>
+        <p class="muted">Bridging ancient Indian wisdom and the modern digital era.</p>
+      </div>
+      <div class="footer-cols">
+        <div><h4>Explore</h4><a href="#/library">Library</a><a href="#/search">Advanced search</a></div>
+        <div><h4>Participate</h4><a href="#/contribute">Share research</a><a href="#/review">Expert panel</a></div>
+        <div><h4>Project</h4><a href="#/about">About & objectives</a></div>
+      </div>
+    </div>
+    <p class="footer-note">Prototype · Shri Ramswaroop Memorial University · B.Sc. (IT) DS/AI</p>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/india.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
